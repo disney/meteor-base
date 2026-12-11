@@ -105,6 +105,7 @@ set_node_version() {
 	elif [[ "$1" == 3.6 ]]; then node_version='26.13.0'
 	elif [[ "$1" == 3.6.1 ]]; then node_version='26.13.1'
 	elif [[ "$1" == 3.6.2 ]]; then node_version='26.13.1'
+	elif [[ "$1" == 3.6.3 ]]; then node_version='26.15.0'
 	fi # End of versions
 }
 
