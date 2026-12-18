@@ -78,7 +78,8 @@ meteor_versions=( \
 	'3.6' \
 	'3.6.1' \
 	'3.6.2' \
-	'3.6.3'
+	'3.6.3' \
+	'3.6.4'
 )
 
 latest_version="${meteor_versions[*]: -1}"
